@@ -17,13 +17,13 @@
 
         body{
             font-family: Arial, sans-serif;
-            padding-top: 90px;
+            padding-top: 95px;
         }
 
-        /* NAVBAR (DARK BLUE + BIGGER) */
+        /* ================= NAVBAR ================= */
         .navbar{
             background-color:#001f4d;
-            padding: 20px 0;
+            padding: 15px 0;
         }
 
         .navbar-brand img{
@@ -33,13 +33,18 @@
         .nav-link{
             font-size: 18px;
             font-weight: 600;
+            color: white !important;
+        }
+
+        .nav-link:hover{
+            color: #ffc107 !important;
         }
 
         /* HERO */
         .hero{
             height: 90vh;
             background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
-                        url('../images/world.png');
+                        url('images/world.png');
             background-size: cover;
             background-position: center;
             color: white;
@@ -53,7 +58,7 @@
             font-weight: bold;
         }
 
-        /* SECTION TITLE */
+        /* TITLE */
         .title{
             text-align: center;
             font-size: 40px;
@@ -66,23 +71,16 @@
             border-radius: 10px;
         }
 
-        /* SERVICES CARDS */
+        /* SERVICES */
         .card img{
             height: 200px;
             object-fit: cover;
         }
 
-        /* CONTACT */
+        /* CONTACT SECTION */
         .contact-section{
             background:#f4f6f9;
             padding: 70px 0;
-        }
-
-        .contact-box{
-            background:white;
-            padding:30px;
-            border-radius:10px;
-            box-shadow:0 5px 15px rgba(0,0,0,0.1);
         }
 
         /* FOOTER */
@@ -96,38 +94,44 @@
 
 <body>
 
-<!-- NAVBAR -->
+<!-- ================= MASTER NAVBAR (COPY EXACT SAME TO ALL PAGES) ================= -->
 <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
 
     <div class="container">
 
         <!-- LOGO -->
-        <a class="navbar-brand" href="#">
-            <img src="../images/TRANSPARENT.png" alt="Logo">
+        <a class="navbar-brand" href="index.html">
+            <img src="images/TRANSPARENT.png" alt="Logo">
         </a>
 
-        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <!-- TOGGLE BUTTON -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#nav">
+
             <span class="navbar-toggler-icon"></span>
+
         </button>
 
+        <!-- NAV LINKS (IMPORTANT: ID MUST MATCH ALL PAGES) -->
         <div class="collapse navbar-collapse justify-content-end" id="nav">
 
             <ul class="navbar-nav gap-3">
 
                 <li class="nav-item">
-                    <a class="nav-link active" href="#">Home</a>
+                    <a class="nav-link active text-warning" href="index.html">Home</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="#about">About</a>
+                    <a class="nav-link" href="index.html#about">About</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="#services">Services</a>
+                    <a class="nav-link" href="services.html">Services</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link" href="#contact">Contact</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
                 </li>
 
             </ul>
@@ -149,7 +153,7 @@
             We build modern websites, secure systems, and digital solutions.
         </p>
 
-        <a href="#contact" class="btn btn-warning btn-lg mt-4">
+        <a href="contact.html" class="btn btn-warning btn-lg mt-4">
             Contact Us
         </a>
 
@@ -165,7 +169,7 @@
     <div class="row align-items-center">
 
         <div class="col-md-6">
-            <img src="../images/IT.jpg" class="img-fluid">
+            <img src="images/IT.jpg" class="img-fluid">
         </div>
 
         <div class="col-md-6">
@@ -184,7 +188,7 @@
 </section>
 
 <!-- SERVICES -->
-<section id="services" class="container my-5">
+<section class="container my-5">
 
     <h2 class="title">Our Services</h2>
 
@@ -192,7 +196,7 @@
 
         <div class="col-md-3">
             <div class="card shadow">
-                <img src="../images/IT.jpg">
+                <img src="images/IT.jpg">
                 <div class="card-body text-center">
                     <h5>Web Development</h5>
                 </div>
@@ -201,7 +205,7 @@
 
         <div class="col-md-3">
             <div class="card shadow">
-                <img src="../images/asssis.png">
+                <img src="images/asssis.png">
                 <div class="card-body text-center">
                     <h5>Cybersecurity</h5>
                 </div>
@@ -210,7 +214,7 @@
 
         <div class="col-md-3">
             <div class="card shadow">
-                <img src="../images/photo3.png">
+                <img src="images/photo3.png">
                 <div class="card-body text-center">
                     <h5>Database</h5>
                 </div>
@@ -219,7 +223,7 @@
 
         <div class="col-md-3">
             <div class="card shadow">
-                <img src="../images/phpto.png">
+                <img src="images/phpto.png">
                 <div class="card-body text-center">
                     <h5>Graphics Design</h5>
                 </div>
@@ -231,39 +235,17 @@
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="contact-section">
+<section class="contact-section text-center">
 
     <div class="container">
 
         <h2 class="title">Contact Us</h2>
 
-        <div class="row justify-content-center">
+        <p>Click below to go to contact page</p>
 
-            <div class="col-md-7">
-
-                <div class="contact-box">
-
-                    <form action="https://formsubmit.co/tekangglory@gmail.com" method="POST">
-
-                        <input type="hidden" name="_captcha" value="false">
-
-                        <input type="text" name="name" class="form-control mb-3" placeholder="Your Name" required>
-
-                        <input type="email" name="email" class="form-control mb-3" placeholder="Your Email" required>
-
-                        <textarea name="message" class="form-control mb-3" rows="5" placeholder="Your Message" required></textarea>
-
-                        <button type="submit" class="btn btn-primary w-100">
-                            Send Message
-                        </button>
-
-                    </form>
-
-                </div>
-
-            </div>
-
-        </div>
+        <a href="contact.html" class="btn btn-primary btn-lg">
+            Contact Page
+        </a>
 
     </div>
 
